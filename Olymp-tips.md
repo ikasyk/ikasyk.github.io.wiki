@@ -36,3 +36,16 @@ int lcm(int a, int b) {
   return a * b / gcd(a, b);
 }
 ```
+
+# Graph Theory
+
+Floyd algorithm:
+```java
+for (int k = 0; k < n; k++) {
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < n; j++) {
+            a[i][j] = Math.min(a[i][j], a[i][k] + a[k][j]);
+        }
+    }
+}
+```
