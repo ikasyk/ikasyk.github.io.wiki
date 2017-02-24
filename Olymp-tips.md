@@ -37,6 +37,23 @@ int lcm(int a, int b) {
 }
 ```
 
+#### Sieve of Eratosthenes
+```java
+int n = 1000,amount = 0;
+boolean[] primes = new boolean[n];
+Arrays.fill(primes,true);
+primes[0] = primes[1] = false;
+for (int i = 2; i < primes.length; i++) {
+    if(primes[i]) {
+        for (int j = 2; i * j < primes.length; j++) {
+            primes[i * j] = false;
+        }
+        System.out.println(i);
+        amount++;
+    }
+}
+```
+
 # Graph Theory
 
 Floyd algorithm:
@@ -49,3 +66,4 @@ for (int k = 0; k < n; k++) {
     }
 }
 ```
+
